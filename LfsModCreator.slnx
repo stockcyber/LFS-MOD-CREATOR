@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LfsModCreator.App/LfsModCreator.App.csproj" />
+  <Project Path="LfsModCreator.Core/LfsModCreator.Core.csproj" />
+  <Project Path="LfsModCreator.Importers/LfsModCreator.Importers.csproj" />
+  <Project Path="LfsModCreator.Tests/LfsModCreator.Tests.csproj" />
+</Solution>
